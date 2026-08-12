@@ -37,4 +37,4 @@
 ## 文件
 
 - [`微信定时自动化任务模板.md`](./微信定时自动化任务模板.md)：完整 Prompt 模板
-
+- [`wechat-scheduled-automation-prompt-template.md`](./wechat-scheduled-automation-prompt-template.md)：结构更明确、便于大模型理解的英文版 Prompt 模板
